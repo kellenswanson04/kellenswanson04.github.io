@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kellen Swanson | Baseball Data Analyst & CS Student</title>
+<meta name="description" content="Kellen Swanson builds models and tools that turn raw baseball tracking data into decisions coaches use. Computer Science and Mathematics at Oregon State.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F3F6F2; --surface:#FFFFFF; --ink:#14211B; --muted:#4B5B53;
+  --grass:#1E5A41; --seam:#B8281E; --line:#D5DED8;
+  --font:'Instrument Sans',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#101A15; --surface:#16231C; --ink:#EAF1EC; --muted:#A3B4AA; --grass:#6CC49A; --seam:#FF6B5E; --line:#2A3B31;}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:17px;line-height:1.6}
+a{color:var(--grass);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--seam);outline-offset:3px;border-radius:4px}
+.wrap{max-width:960px;margin:0 auto;padding:0 24px}
+header.top{display:flex;justify-content:space-between;align-items:center;padding:20px 0;border-bottom:1px solid var(--line)}
+header.top strong{font-weight:700}
+nav a{margin-left:20px;color:var(--muted);text-decoration:none;font-size:15px}
+nav a:hover{color:var(--ink)}
+.hero{display:grid;grid-template-columns:1.3fr 1fr;gap:48px;align-items:center;padding:72px 0 64px}
+h1{font-size:clamp(40px,7vw,68px);line-height:1.02;margin:0 0 20px;font-weight:700;letter-spacing:-0.02em}
+.lede{font-size:20px;color:var(--muted);max-width:30em;margin:0 0 28px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:11px 20px;border-radius:6px;font-weight:600;text-decoration:none;border:2px solid var(--grass)}
+.btn.primary{background:var(--grass);color:var(--bg)}
+.btn.ghost{color:var(--grass)}
+.btn:hover{border-color:var(--seam)}
+.zone{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px}
+.zone svg{width:100%;height:auto;display:block}
+.zone p{margin:8px 0 0;font-size:13px;color:var(--muted)}
+section{padding:56px 0;border-top:1px solid var(--line)}
+h2{font-size:28px;margin:0 0 24px;letter-spacing:-0.01em}
+.about p{max-width:38em;margin:0 0 16px}
+.job{display:grid;grid-template-columns:180px 1fr;gap:24px;padding:20px 0;border-bottom:1px solid var(--line)}
+.job:last-child{border-bottom:0}
+.job .when{color:var(--muted);font-size:15px}
+.job h3{margin:0;font-size:19px}
+.job .org{color:var(--muted);margin:0 0 8px}
+ul{margin:0;padding-left:20px}
+li{margin-bottom:6px}
+.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}
+.proj{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--seam);border-radius:4px 10px 10px 4px;padding:24px}
+.proj h3{margin:0 0 4px;font-size:20px}
+.tags{color:var(--muted);font-size:14px;margin:0 0 12px}
+.skills dl{margin:0;display:grid;grid-template-columns:140px 1fr;gap:12px 24px}
+.skills dt{font-weight:600}
+.skills dd{margin:0;color:var(--muted)}
+footer{padding:48px 0 64px;border-top:1px solid var(--line);color:var(--muted);font-size:15px}
+@media (max-width:760px){
+  .hero{grid-template-columns:1fr;padding:48px 0}
+  .job{grid-template-columns:1fr;gap:4px}
+  .skills dl{grid-template-columns:1fr;gap:2px 0}
+  .skills dd{margin-bottom:12px}
+  nav a{margin-left:14px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <strong>Kellen Swanson</strong>
+    <nav aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div>
+        <h1>I turn raw tracking data into decisions coaches use.</h1>
+        <p class="lede">Computer Science and Mathematics student at Oregon State, and data analyst for Oregon State Baseball. I build predictive models, automated scouting reports, and tools to put them in front of coaches.</p>
+        <div class="btns">
+          <a class="btn primary" href="#projects">See my projects</a>
+          <a class="btn ghost" href="Kellen-Swanson-Resume.pdf">Download resume</a>
+        </div>
+      </div>
+      <figure class="zone" style="margin:0">
+        <svg viewBox="0 0 220 260" role="img" aria-label="Illustrative strike zone chart with three clusters of pitch locations">
+          <rect x="1" y="1" width="218" height="258" rx="6" fill="none"/>
+          <rect x="55" y="55" width="110" height="140" fill="none" stroke="currentColor" stroke-width="2" opacity=".55"/>
+          <g stroke="currentColor" stroke-width="1" opacity=".18">
+            <line x1="91.7" y1="55" x2="91.7" y2="195"/><line x1="128.3" y1="55" x2="128.3" y2="195"/>
+            <line x1="55" y1="101.7" x2="165" y2="101.7"/><line x1="55" y1="148.3" x2="165" y2="148.3"/>
+          </g>
+          <g fill="#1E5A41" fill-opacity=".85"><circle cx="70" cy="70" r="5"/><circle cx="78" cy="78" r="5"/><circle cx="66" cy="84" r="5"/><circle cx="84" cy="66" r="5"/><circle cx="74" cy="92" r="5"/></g>
+          <g fill="#B8281E" fill-opacity=".85"><circle cx="140" cy="150" r="5"/><circle cx="148" cy="162" r="5"/><circle cx="132" cy="160" r="5"/><circle cx="150" cy="176" r="5"/><circle cx="138" cy="172" r="5"/></g>
+          <g fill="#D9A400" fill-opacity=".9"><circle cx="108" cy="120" r="5"/><circle cx="118" cy="112" r="5"/><circle cx="100" cy="130" r="5"/><circle cx="112" cy="104" r="5"/></g>
+          <path d="M80 225 L140 225 L152 233 L140 241 L80 241 L68 233 Z" fill="none" stroke="currentColor" stroke-width="1.5" opacity=".4"/>
+        </svg>
+        <p>Illustrative pitch locations. Replace this with a chart from your own work.</p>
+      </figure>
+    </div>
+
+    <section id="about" class="about">
+      <h2>About</h2>
+      <p>At Oregon State, I analyze daily TrackMan data from practices, scrimmages, and NCAA games, and turn it into player development insights for the coaching staff.</p>
+      <p>I've built models for Stuff+, xwOBA, pitch expectancy, and a custom WAR, along with automated reports and working towards full-stack web app that hosts the team's analytics. I'm looking for internships and roles in baseball analytics, R&amp;D, and data science.</p>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <div class="job">
+        <div class="when">Sep 2024 to present</div>
+        <div>
+          <h3>Data Analyst</h3>
+          <p class="org">Oregon State University Baseball, Corvallis, OR</p>
+          <ul>
+            <li>Analyze daily TrackMan data across practices, scrimmages, and NCAA competition to deliver player development insights.</li>
+            <li>Wrote Python scripts that convert raw tracking data into PDF scouting and diagnostic reports for coaches.</li>
+            <li>Built predictive models and maintain a full-stack web app that hosts team analytics, spray charts, and scouting reports.</li>
+            <li>Work with coaches and athletic training staff to monitor workload metrics and reduce injury risk.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="job">
+        <div class="when">July 2026</div>
+        <div>
+          <h3>Lead Analytical Scout</h3>
+          <p class="org">Perfect Game Australia, Gold Coast, QLD</p>
+          <ul>
+            <li>Led analytical strategy within a 10-person coaching and scouting staff for player evaluation and international scouting.</li>
+            <li>Taught athletes and coaches advanced sabermetrics and tracking metrics to guide performance plans and game preparation.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="job">
+        <div class="when">Apr to Aug 2024</div>
+        <div>
+          <h3>Head of Data Analytics</h3>
+          <p class="org">Corvallis Knights Baseball, Corvallis, OR</p>
+          <ul>
+            <li>Managed a 3-person analytics internship team, from dataset synthesis to model deployment for game-day operations.</li>
+            <li>Built Stuff+, xwOBA, pitch expectancy, and custom WAR models to produce pitcher scouting profiles, hitter attack approaches, runner aggressiveness profiles, and defensive shift cards.</li>
+            <li>Worked inside the coaching staff to turn model output into in-game strategy.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="projects">
+        <article class="proj">
+          <h3>xRV-Modeled Stuff+</h3>
+          <p class="tags">Python, scikit-learn, Pandas</p>
+          <p>A pitching model that combines expected run value (xRV) with Stuff+ to rate pitch effectiveness and movement profiles. Trained classification and regression models on high-dimensional tracking features to produce objective ratings for pitcher arsenals.</p>
+          <p><a href="https://github.com/kellenswanson04">View on GitHub</a></p>
+        </article>
+        <article class="proj">
+          <h3>Pitcher Scouting Reports</h3>
+          <p class="tags">Python, Pandas, Matplotlib, ReportLab</p>
+          <p>An end-to-end pipeline that takes raw TrackMan data and produces multi-page diagnostic reports. It automates pitch movement profiles, release geometry, and zone charts so coaching staffs can read them at a glance.</p>
+          <p><a href="https://github.com/kellenswanson04">View on GitHub</a></p>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="skills">
+      <h2>Skills</h2>
+      <dl>
+        <dt>Languages</dt><dd>Python, SQL, R, C/C++, Java, JavaScript, HTML/CSS</dd>
+        <dt>Data and ML</dt><dd>Pandas, scikit-learn, Matplotlib, predictive modeling, feature engineering</dd>
+        <dt>Baseball tech</dt><dd>TrackMan, Rapsodo, HitTrax, Edgertronic, Blast, ArmCare, and more</dd>
+      </dl>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <h2>Contact</h2>
+    <p><a href="mailto:swansonkellen1@gmail.com">swansonkellen1@gmail.com</a><br>
+    <a href="https://www.linkedin.com/in/kellen-swanson-b42893308/">LinkedIn</a> &nbsp;|&nbsp; <a href="https://github.com/kellenswanson04">GitHub</a></p>
+    <p>Corvallis, Oregon</p>
+  </footer>
+</div>
+</body>
+</html>
